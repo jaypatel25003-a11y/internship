@@ -1,0 +1,1 @@
+print("Jay","21","Valsad")
